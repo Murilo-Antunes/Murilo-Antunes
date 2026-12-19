@@ -4,9 +4,6 @@
 
 <br />
 
-<a href="https://github.com/Murilo-Antunes">
-  <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
 <a href="https://www.linkedin.com/in/murilo-antunes-255066289/">
   <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
