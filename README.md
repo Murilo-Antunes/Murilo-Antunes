@@ -24,7 +24,7 @@
 <tr>
 <td width="68%" valign="top">
 
-### Desenvolvedor em formação | Front-end Developer
+### Desenvolvedor de sistemas
 
 Sou um desenvolvedor formado no curso técnico em **Desenvolvimento de Sistemas** no SENAI Vicente Amato.
 
