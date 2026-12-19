@@ -74,6 +74,4 @@ Atualmente, meu foco está em **JavaScript e Vue.js**. Também estudo desenvolvi
 
 <div align="center">
 
-<img width="100%" src="./assets/space-footer.jpg" alt="Faixa espacial colorida" />
-
 </div>
